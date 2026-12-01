@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset CSV
+data/*.csv
+
+# Dados do MinIO do instrutor (nunca versionar no Git)
+instructor/minio-data/
